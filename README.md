@@ -24,4 +24,4 @@ This project is part of the *Frontend Mentor* challenges and focuses on layout, 
   - Responsive design  
 
 ## 🌐 Live Demo
-[View Live Project] ()
+[View Live Project] (https://mohamed-abdalla-dev.github.io/Chat-app-CSS-illustration/)
